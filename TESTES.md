@@ -119,9 +119,3 @@ Este documento descreve o roteiro de testes manuais do sistema, cobrindo os flux
 | 12.3 | Tabelas (Avaliações, Sessões) em mobile | Possuem rolagem horizontal, sem quebrar o layout |
 | 12.4 | Modo Foco em mobile | Cronômetro e botões continuam legíveis e utilizáveis |
 | 12.5 | Calendário em mobile | Botões da barra de ferramentas do FullCalendar empilham verticalmente |
-
----
-
-### Como reportar um teste com falha
-
-Ao encontrar um comportamento diferente do esperado, anote: navegador/dispositivo usado, passos exatos para reproduzir, resultado obtido vs. esperado, e (se possível) uma captura de tela. Isso facilita tanto a correção quanto a documentação de bugs conhecidos no TCC.
