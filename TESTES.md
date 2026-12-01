@@ -1,6 +1,6 @@
 # StudyHub — Testes Manuais
 
-Este documento descreve o roteiro de testes manuais do sistema, cobrindo os fluxos principais e os casos de borda de segurança. Recomendado para a seção de "Testes" do TCC.
+Este documento descreve o roteiro de testes manuais do sistema, cobrindo os fluxos principais e os casos de borda de segurança.
 
 > Pré-requisito: sistema instalado conforme o `README.md`, com o banco `studyhub.sql` importado (já contém os usuários de demonstração).
 
