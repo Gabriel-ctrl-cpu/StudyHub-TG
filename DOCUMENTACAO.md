@@ -959,15 +959,6 @@ Cada arquivo JS tem uma responsabilidade única, seguindo a orientação do prom
 | Exclusão em cascata consistente | Constraints `ON DELETE CASCADE`/`SET NULL` no banco |
 
 ---
-
-## 23. Sugestões para a documentação acadêmica (TCC)
-
-Para os capítulos formais do trabalho, esta implementação já fornece a base para:
-
-- **Diagrama de casos de uso** — cada rota de `routes/web.php` corresponde, em geral, a um caso de uso (ex: "Cadastrar tarefa", "Iniciar sessão de foco", "Excluir conta").
-- **DER (Diagrama Entidade-Relacionamento)** — a seção 4 desta documentação, junto com o `database/studyhub.sql`, já descreve entidades, atributos e relacionamentos prontos para serem desenhados.
-- **Modelo lógico/físico** — o próprio `studyhub.sql` já é o modelo físico; o lógico pode ser derivado removendo os detalhes específicos do MySQL (tipos, engine, índices).
-- **Dicionário de dados** — a tabela de cada seção do capítulo 4 pode ser expandida coluna a coluna (tipo, tamanho, nulidade, chave) diretamente a partir do `CREATE TABLE` de cada tabela.
 - **Requisitos funcionais/não funcionais** — os 11 módulos descritos nas seções 9–20 mapeiam diretamente para requisitos funcionais; a seção 22 (segurança) e a responsividade (`responsive.css`) mapeiam para requisitos não funcionais.
 - **Arquitetura MVC** — a seção 2 já descreve o fluxo de uma requisição de ponta a ponta, ilustração que pode virar diretamente um diagrama de arquitetura na apresentação.
 
