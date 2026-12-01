@@ -28,7 +28,6 @@
 20. [Módulo: Configurações](#20-módulo-configurações)
 21. [Front-end: CSS e JavaScript](#21-front-end-css-e-javascript)
 22. [Segurança — resumo consolidado](#22-segurança--resumo-consolidado)
-23. [Sugestões para a documentação acadêmica (TCC)](#23-sugestões-para-a-documentação-acadêmica-tcc)
 
 ---
 
